@@ -5,7 +5,7 @@ import { FiCheckCircle, FiInfo } from "react-icons/fi";
 
 // Your Calendly link - REPLACE WITH YOUR ACTUAL CALENDLY LINK
 // Format: https://calendly.com/your-username/event-name
-const CALENDLY_URL = "https://calendly.com/blockcsherpa/Invorious-discovery-call-30-min";
+const CALENDLY_URL = "https://calendly.com/Invorious-discovery-call-30-min";
 
 export default function ServiceSchedulePage({ slug }: { slug?: string }) {
   // Handle booking - redirect to Calendly
