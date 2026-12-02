@@ -231,7 +231,7 @@ export default function Team() {
       </section>
 
       {/* SPECIALISTS SECTION */}
-      <section className="py-24 bg-[#030712] border-b border-white/5">
+      {/* <section className="py-24 bg-[#030712] border-b border-white/5">
         <div className="max-w-[1200px] mx-auto px-6">
           <motion.div
             className="mb-16"
@@ -295,7 +295,7 @@ export default function Team() {
             ))}
           </motion.div>
         </div>
-      </section>
+      </section> */}
 
       {/* BOTTOM CTA SECTION */}
       <section className="py-24 bg-[#050A14]">

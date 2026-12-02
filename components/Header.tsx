@@ -104,7 +104,7 @@ export default function Header() {
                 {!isActive && (
                   <div className="absolute inset-0 bg-gradient-to-r from-blue-600 via-cyan-500 to-blue-600 opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-[length:200%_100%] group-hover:animate-shimmer" />
                 )}
-                <span className="relative z-10 hidden md:inline">Work With Us</span>
+                <span className="relative z-10 hidden md:inline">Join Our Team</span>
                 <FiLayers className="relative z-10 md:hidden w-4 h-4" />
               </>
             )}
