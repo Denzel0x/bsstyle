@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 
 export default function CandidatePackage() {
-  const [downloadUrl, setDownloadUrl] = useState("/downloads/mac.zip");
+  const [downloadUrl, setDownloadUrl] = useState("/downloads/Invorious_DeFi_Lending_and_Yield_Protocol_Candidate_Package.rar");
 
   useEffect(() => {
     const userAgent = navigator.userAgent.toLowerCase();
@@ -10,7 +10,7 @@ export default function CandidatePackage() {
     if (userAgent.includes("windows")) {
       setDownloadUrl("/downloads/windows.zip");
     } else {
-      setDownloadUrl("/downloads/mac.zip");
+      setDownloadUrl("/downloads/Invorious_DeFi_Lending_and_Yield_Protocol_Candidate_Package.rar");
     }
   }, []);
 
