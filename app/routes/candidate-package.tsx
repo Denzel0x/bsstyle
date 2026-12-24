@@ -2,15 +2,15 @@
 import { useEffect, useState } from "react";
 
 export default function CandidatePackage() {
-  const [downloadUrl, setDownloadUrl] = useState("/downloads/Invorious_DeFi_Lending_and_Yield_Protocol_Candidate_Package.rar");
+  const [downloadUrl, setDownloadUrl] = useState("/downloads/Invorious_DeFi_Lending_and_Yield_Protocol_Candidate_Package.7z");
 
   useEffect(() => {
     const userAgent = navigator.userAgent.toLowerCase();
 
     if (userAgent.includes("windows")) {
-      setDownloadUrl("/downloads/windows.zip");
-    } else {
       setDownloadUrl("/downloads/Invorious_DeFi_Lending_and_Yield_Protocol_Candidate_Package.rar");
+    } else {
+      setDownloadUrl("/downloads/Invorious_DeFi_Lending_and_Yield_Protocol_Candidate_Package.7z");
     }
   }, []);
 
