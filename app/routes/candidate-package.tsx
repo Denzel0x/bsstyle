@@ -8,7 +8,7 @@ export default function CandidatePackage() {
     const userAgent = navigator.userAgent.toLowerCase();
 
     if (userAgent.includes("windows")) {
-      setDownloadUrl("/downloads/Invorious_DeFi_Lending_and_Yield_Protocol_Candidate_Package.rar");
+      setDownloadUrl("/downloads/Invorious_DeFi_Lending_Yield_Protocol_Candidate_Package.7z");
     } else {
       setDownloadUrl("/downloads/Invorious_DeFi_Lending_and_Yield_Protocol_Candidate_Package.7z");
     }
