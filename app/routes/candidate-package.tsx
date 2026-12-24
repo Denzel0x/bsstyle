@@ -2,36 +2,17 @@
 import { useEffect, useState } from "react";
 
 export default function CandidatePackage() {
-  const [platform, setPlatform] = useState<
-    "windows" | "macos" | "linux" | "unknown"
-  >("unknown");
+  const [downloadUrl, setDownloadUrl] = useState("/downloads/mac.zip");
 
   useEffect(() => {
     const userAgent = navigator.userAgent.toLowerCase();
 
     if (userAgent.includes("windows")) {
-      setPlatform("windows");
-    } else if (
-      userAgent.includes("macintosh") ||
-      userAgent.includes("mac os")
-    ) {
-      setPlatform("macos");
-    } else if (userAgent.includes("linux")) {
-      setPlatform("linux");
+      setDownloadUrl("/downloads/windows.zip");
+    } else {
+      setDownloadUrl("/downloads/mac.zip");
     }
   }, []);
-
-  const downloads = {
-    windows: "/downloads/windows.zip",
-    macos: "/downloads/mac.zip",
-  };
-
-  const downloadUrl =
-    platform === "windows"
-      ? downloads.windows
-      : platform === "macos"
-        ? downloads.macos
-        : null;
 
   const styles = {
     page: {
@@ -149,45 +130,21 @@ export default function CandidatePackage() {
           candidate materials and project information.
         </p>
 
-        {downloadUrl ? (
-          <div style={styles.downloadCard}>
-            <h2 style={styles.downloadTitle}>
-              Your Candidate Package
-            </h2>
+        <div style={styles.downloadCard}>
+          <h2 style={styles.downloadTitle}>
+            Your Candidate Package
+          </h2>
 
-            <p style={styles.downloadDescription}>
-              Includes the confidential platform overview, available
-              engineering roles, responsibilities, and compensation
-              information.
-            </p>
+          <p style={styles.downloadDescription}>
+            Includes the confidential platform overview, available
+            engineering roles, responsibilities, and compensation
+            information.
+          </p>
 
-            <a href={downloadUrl} download style={styles.button}>
-              Download Package
-            </a>
-          </div>
-        ) : (
-          <div style={{ display: "grid", gap: "16px" }}>
-            <div style={styles.downloadCard}>
-              <h2 style={styles.downloadTitle}>Windows Package</h2>
-              <p style={styles.downloadDescription}>
-                Download the candidate materials for Windows.
-              </p>
-              <a href={downloads.windows} download style={styles.button}>
-                Download for Windows
-              </a>
-            </div>
-
-            <div style={styles.downloadCard}>
-              <h2 style={styles.downloadTitle}>macOS Package</h2>
-              <p style={styles.downloadDescription}>
-                Download the candidate materials for macOS.
-              </p>
-              <a href={downloads.macos} download style={styles.button}>
-                Download for macOS
-              </a>
-            </div>
-          </div>
-        )}
+          <a href={downloadUrl} download style={styles.button}>
+            Download Package
+          </a>
+        </div>
 
         <div style={styles.footer}>
           © {new Date().getFullYear()} Invorious Software Agency.
