@@ -297,30 +297,31 @@ export default function CandidatePackage() {
         </div>
 
         <h1 style={styles.heading}>
-          Explore the future of
+          Building the future of
           <br />
           <span style={styles.gradientText}>
-            AI-powered trading.
+            decentralized finance.
           </span>
         </h1>
 
         <p style={styles.description}>
           Thank you for your interest in opportunities with Invorious.
-          We are building an AI-powered crypto trading platform and
-          expanding our engineering capabilities. Access the confidential
-          candidate package below to learn more about the project and
-          available opportunities.
+          We are developing an advanced DeFi lending and yield protocol
+          designed around overcollateralized borrowing, live collateral
+          pricing, and secure on-chain risk management. Access the
+          confidential candidate package below to explore the platform,
+          its architecture, and the engineering opportunities.
         </p>
 
         <div style={styles.visual}>
           <div>
             <div style={styles.visualLabel}>
-              PROJECT OVERVIEW
+              PROTOCOL OVERVIEW
             </div>
             <div style={styles.visualTitle}>
-              Artificial Intelligence
+              Lending & Yield
               <br />
-              × Digital Asset Markets
+              × On-chain Risk Infrastructure
             </div>
           </div>
 
@@ -342,8 +343,9 @@ export default function CandidatePackage() {
           </div>
 
           <p style={styles.downloadDescription}>
-            Includes the platform overview, engineering opportunities,
-            role responsibilities, technical requirements, and
+            Includes the protocol overview, platform architecture,
+            current development status, planned Web3 implementation,
+            engineering opportunities, technical requirements, and
             compensation information.
           </p>
 
